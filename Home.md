@@ -3,9 +3,9 @@ Welcome to the TeamAgile wiki for Agile Projects.
 In the next wiki pages you will find:
 
 * Group Meeting Reports -- add new meeting reports 
-* Stakeholder Register
-* Personas
-* Resource Needs Table
-* Gantt Chart
-* Risk Register
+* Stakeholder Register -- DONE
+* Personas -- DONE
+* Resource Needs Table - finish table + create png + upload + add here
+* Gantt Chart -- finish chart + create png + upload + add here
+* Risk Register 
 * -- anything else??
