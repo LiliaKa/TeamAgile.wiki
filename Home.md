@@ -7,5 +7,5 @@ In the next wiki pages you will find:
 * Personas -- DONE
 * Resource Needs Table - finish table + create png + upload + add here
 * Gantt Chart -- finish chart + create png + upload + add here
-* Risk Register 
+* Risk Register -- finish register + create png + upload + add here 
 * -- anything else??
