@@ -1,8 +1,11 @@
-Welcome to the TeamAgile wiki!
+Welcome to the TeamAgile wiki for Agile Projects.
 
-In the next wiki pages you will find our group's files for:
+In the next wiki pages you will find:
 
-* Stakeholder register
-* Gantt Chart
+* Group Meeting Reports -- add new meeting reports 
+* Stakeholder Register
 * Personas
-* ADD the rest, ORDER...
+* Resource Needs Table
+* Gantt Chart
+* Risk Register
+* -- anything else??
