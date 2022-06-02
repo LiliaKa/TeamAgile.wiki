@@ -1,1 +1,1 @@
-![](GITRepo-Documents/UserAcceptanceTest.png)
+![](https://github.com/LiliaKa/TeamAgile/blob/main/GITRepo-Documents/UserAcceptanceTest.png)
